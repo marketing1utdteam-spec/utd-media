@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T00:40:05+0100",
+ "generatedAt": "2026-12-11T01:13:55+0100",
  "source": "https://themes.shopify.com — офіційний Shopify Theme Store",
  "note": "Публічні дані зі сторінок тем в офіційному Shopify Theme Store: відсоток схвальних відгуків, кількість відгуків, ціна. Стор НЕ має оцінки в зірочках, тому ratingValue це відсоток, а bestRating=100. Оновлюється автоматично раз на добу. Поле stale=true означає, що цього разу зняти не вдалось і показано попереднє значення.",
  "themes": [
@@ -15,7 +15,7 @@
    "percentPositive": 91,
    "price": 100.0,
    "priceCurrency": "USD",
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   },
   {
    "slug": "allure",
@@ -29,7 +29,7 @@
    "percentPositive": 91,
    "price": 100.0,
    "priceCurrency": "USD",
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   },
   {
    "slug": "ultra",
@@ -43,7 +43,7 @@
    "percentPositive": 94,
    "price": 100.0,
    "priceCurrency": "USD",
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   },
   {
    "slug": "boutique",
@@ -57,7 +57,7 @@
    "percentPositive": 100,
    "price": 160.0,
    "priceCurrency": "USD",
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   },
   {
    "slug": "victory",
@@ -71,7 +71,7 @@
    "percentPositive": 100,
    "price": 320.0,
    "priceCurrency": "USD",
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   },
   {
    "slug": "impression",
@@ -85,7 +85,7 @@
    "percentPositive": 100,
    "price": 340.0,
    "priceCurrency": "USD",
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   }
  ]
 }
